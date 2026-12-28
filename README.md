@@ -21,7 +21,7 @@ Status Hub is a small native macOS panel that sits on the desktop and gathers th
 - While Status Hub is showing, it can hide the app's icon from the menu bar. If Status Hub quits, crashes or stops responding (heartbeat timeout), the icon is automatically restored to the menu bar.
 - Display options per app include showing the item in Status Hub only, in both Status Hub and the menu bar, or in the menu bar only.
 
-Known companion apps include [Weekly Plan](https://github.com/Ethan-Khalil-Shen/weekly-plan) and [Imperial Hub](https://github.com/Ethan-Khalil-Shen/imperial-hub).
+Known companion apps include [Weekly Plan](https://github.com/Ethan-Khalil-Shen/weekly-plan) and [LinkHub](https://github.com/Ethan-Khalil-Shen/link-hub).
 
 ## Download
 
