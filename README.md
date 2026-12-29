@@ -9,7 +9,7 @@
 
 > **About this repository.** This is the official showcase, documentation, release and feedback repository for Status Hub. The application's source code is private and proprietary and is not included here.
 
-> [TODO: add screenshot] — the Status Hub panel with companion app items.
+> Screenshots coming soon — the Status Hub panel with companion app items.
 
 Status Hub is a small native macOS panel that sits on the desktop and gathers the menu bar items of companion apps in one place, so they stay visible and clickable when the menu bar runs out of room, for example behind a MacBook notch.
 
@@ -25,7 +25,7 @@ Known companion apps include [Weekly Plan](https://github.com/Ethan-Khalil-Shen/
 
 ## Download
 
-> [TODO: add download link] — release builds will be published on this repository's Releases page.
+> Coming soon — release builds will be published on this repository's Releases page.
 
 ## Feedback
 
